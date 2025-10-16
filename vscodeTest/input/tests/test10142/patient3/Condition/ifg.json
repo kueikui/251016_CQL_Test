@@ -1,0 +1,15 @@
+{
+  "resourceType": "Condition",
+  "id": "ifg1",
+  "code": {
+    "coding": [
+      {
+        "system": "http://hl7.org/fhir/sid/icd-10-cm",
+        "code": "R73.01",
+        "display": "Impaired Fasting Glucose"
+      }
+    ]
+  },
+  "subject": { "reference": "Patient/patient3" },
+  "onsetDateTime": "2025-05-01"
+}

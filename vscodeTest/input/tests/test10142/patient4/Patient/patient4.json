@@ -1,0 +1,13 @@
+{
+  "resourceType": "Patient",
+  "id": "patient4",
+  "name": [
+    {
+      "use": "official",
+      "family": "Smith",
+      "given": ["Alice"]
+    }
+  ],
+  "gender": "female",
+  "birthDate": "1975-06-15"
+}

@@ -1,0 +1,44 @@
+CQL: c:\Users\user\Desktop\vscodeTest\input\cql
+Terminology: c:\Users\user\Desktop\vscodeTest\input\vocabulary\valueset
+Test cases:
+Patient - c:\Users\user\Desktop\vscodeTest\input\tests\test10141\Patient
+patient1 - c:\Users\user\Desktop\vscodeTest\input\tests\test10141\patient1
+patient2 - c:\Users\user\Desktop\vscodeTest\input\tests\test10141\patient2
+
+Hello=123456778
+HelloWorld=Your CQL extension works if you see this text in the output HelloWorld.TXT file
+Patient=null
+femaleandAge45upandBMI>=25=null
+
+Hello=123456778
+HelloWorld=Your CQL extension works if you see this text in the output HelloWorld.TXT file
+Patient=Patient(id=patient1)
+femaleandAge45upandBMI>=25=true
+
+Hello=123456778
+HelloWorld=Your CQL extension works if you see this text in the output HelloWorld.TXT file
+Patient=Patient(id=patient2)
+femaleandAge45upandBMI>=25=null
+
+
+Evaluation logs:
+6087838 [pool-2-thread-1] INFO  o.c.fhir.npm.NpmPackageManager Loading core FHIR version hl7.fhir.r4.core 
+6088369 [pool-2-thread-1] INFO  o.c.fhir.npm.NpmPackageManager Loading package: hl7.fhir.us.cqfmeasures 
+6088457 [pool-2-thread-1] INFO  o.c.fhir.npm.NpmPackageManager Loading package: fhir.cqf.common#4.0.1 
+6088462 [pool-2-thread-1] INFO  o.c.fhir.npm.NpmPackageManager Loading package: hl7.fhir.uv.cpg#1.0.0 
+6088595 [pool-2-thread-1] INFO  o.c.fhir.npm.NpmPackageManager Loading package: hl7.fhir.us.qicore#4.1.1 
+6088654 [pool-2-thread-1] INFO  o.c.fhir.npm.NpmPackageManager Loading package: hl7.fhir.us.core#3.1.1 
+6088716 [pool-2-thread-1] INFO  o.c.fhir.npm.NpmPackageManager Loading package: us.nlm.vsac#0.4.0 
+6089218 [pool-2-thread-1] INFO  o.o.c.f.u.r.ig.IgConventions Auto-detected repository configuration: IGConventions [typeLayout=FLAT, categoryLayout=FLAT compartmentLayout=FLAT, filenameMode=ID_ONLY] 
+6089222 [pool-2-thread-1] INFO  o.o.c.f.u.r.ig.IgConventions Auto-detected repository configuration: IGConventions [typeLayout=FLAT, categoryLayout=FLAT compartmentLayout=FLAT, filenameMode=ID_ONLY] 
+6089318 [pool-2-thread-1] DEBUG o.o.c.f.c.e.r.BaseRetrieveProvider No profile-specific template id specified. Returning unfiltered resources. 
+6089320 [pool-2-thread-1] DEBUG o.o.c.f.c.e.r.BaseRetrieveProvider Found Patient with id patient6. Skipping. 
+6089323 [pool-2-thread-1] INFO  o.o.c.f.u.r.ig.IgConventions Auto-detected repository configuration: IGConventions [typeLayout=DIRECTORY_PER_TYPE, categoryLayout=FLAT compartmentLayout=FLAT, filenameMode=ID_ONLY] 
+6089327 [pool-2-thread-1] INFO  o.o.c.f.u.r.ig.IgConventions Auto-detected repository configuration: IGConventions [typeLayout=FLAT, categoryLayout=FLAT compartmentLayout=FLAT, filenameMode=ID_ONLY] 
+6089328 [pool-2-thread-1] DEBUG o.o.c.f.c.e.r.BaseRetrieveProvider No profile-specific template id specified. Returning unfiltered resources. 
+6089335 [pool-2-thread-1] INFO  o.o.c.f.u.r.ig.IgConventions Auto-detected repository configuration: IGConventions [typeLayout=DIRECTORY_PER_TYPE, categoryLayout=FLAT compartmentLayout=FLAT, filenameMode=ID_ONLY] 
+6089339 [pool-2-thread-1] INFO  o.o.c.f.u.r.ig.IgConventions Auto-detected repository configuration: IGConventions [typeLayout=FLAT, categoryLayout=FLAT compartmentLayout=FLAT, filenameMode=ID_ONLY] 
+6089340 [pool-2-thread-1] DEBUG o.o.c.f.c.e.r.BaseRetrieveProvider No profile-specific template id specified. Returning unfiltered resources. 
+6089340 [pool-2-thread-1] WARN  c.u.fhir.parser.LenientErrorHandler Unknown element 'condition' found while parsing 
+
+elapsed: 1.533 seconds

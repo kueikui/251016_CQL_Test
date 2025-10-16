@@ -1,0 +1,17 @@
+{
+  "resourceType": "Observation",
+  "id": "hba1c1",
+  "status": "final",
+  "code": {
+    "coding": [
+      {
+        "system": "http://loinc.org",
+        "code": "4548-4",
+        "display": "Hemoglobin A1c"
+      }
+    ]
+  },
+  "subject": { "reference": "Patient/patient3" },
+  "effectiveDateTime": "2025-10-01",
+  "valueQuantity": { "value": 5.6, "unit": "%" }
+}

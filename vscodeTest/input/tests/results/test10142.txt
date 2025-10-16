@@ -1,0 +1,227 @@
+CQL: c:\Users\user\Desktop\vscodeTest\input\cql
+Terminology: c:\Users\user\Desktop\vscodeTest\input\vocabulary\valueset
+Test cases:
+patient3 - c:\Users\user\Desktop\vscodeTest\input\tests\test10142\patient3
+patient4 - c:\Users\user\Desktop\vscodeTest\input\tests\test10142\patient4
+
+BMIup25=[Observation(id=bmi1)]
+HgA1CTestInLast6Months=[Observation(id=hba1c1)]
+IFGTestinLast1Year=[Condition(id=ifg1)]
+NumberofHgA1CTest=1
+NumberofIFGTest=1
+Patient=Patient(id=patient3)
+PatientExclusion=true
+PatientInclusion=true
+Summary=Patient has 1 HgA1C tests in last 6 months and 1 IFG tests in last 1 year.
+femaleandAge45up=true
+
+BMIup25=[Observation(id=bmi1)]
+HgA1CTestInLast6Months=[]
+IFGTestinLast1Year=[]
+NumberofHgA1CTest=0
+NumberofIFGTest=0
+Patient=Patient(id=patient4)
+PatientExclusion=false
+PatientInclusion=true
+Summary=Patient has 0 HgA1C tests in last 6 months and 0 IFG tests in last 1 year.
+femaleandAge45up=true
+
+
+Evaluation logs:
+144217 [pool-2-thread-1] INFO  o.c.fhir.npm.NpmPackageManager Loading core FHIR version hl7.fhir.r4.core 
+144834 [pool-2-thread-1] INFO  o.c.fhir.npm.NpmPackageManager Loading package: hl7.fhir.us.cqfmeasures 
+144930 [pool-2-thread-1] INFO  o.c.fhir.npm.NpmPackageManager Loading package: fhir.cqf.common#4.0.1 
+144930 [pool-2-thread-1] INFO  o.c.fhir.npm.NpmPackageManager Loading package: hl7.fhir.uv.cpg#1.0.0 
+145113 [pool-2-thread-1] INFO  o.c.fhir.npm.NpmPackageManager Loading package: hl7.fhir.us.qicore#4.1.1 
+145182 [pool-2-thread-1] INFO  o.c.fhir.npm.NpmPackageManager Loading package: hl7.fhir.us.core#3.1.1 
+145280 [pool-2-thread-1] INFO  o.c.fhir.npm.NpmPackageManager Loading package: us.nlm.vsac#0.4.0 
+145715 [pool-2-thread-1] INFO  o.o.c.f.u.r.ig.IgConventions Auto-detected repository configuration: IGConventions [typeLayout=DIRECTORY_PER_TYPE, categoryLayout=FLAT compartmentLayout=FLAT, filenameMode=ID_ONLY] 
+145729 [pool-2-thread-1] INFO  o.o.c.f.u.r.ig.IgConventions Auto-detected repository configuration: IGConventions [typeLayout=FLAT, categoryLayout=FLAT compartmentLayout=FLAT, filenameMode=ID_ONLY] 
+146116 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.Observation 
+146117 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.MedicationStatement 
+146117 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.CarePlan 
+146118 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.MedicationDispense 
+146118 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.DocumentReference 
+146118 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Observation$ObservationComponentComponent 
+146119 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.Media 
+146119 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.MedicationAdministration 
+146119 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.Encounter 
+146119 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.CareTeam 
+146119 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.Immunization 
+146119 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Observation$ObservationReferenceRangeComponent 
+146119 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.DeviceMetric 
+146119 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.DeviceRequest 
+146120 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.MedicationRequest 
+146120 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.NutritionOrder 
+146120 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.ImagingStudy 
+146120 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.Procedure 
+146120 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.ServiceRequest 
+146121 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.MolecularSequence 
+146121 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.Specimen 
+146121 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.QuestionnaireResponse 
+146121 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.ImmunizationRecommendation 
+146122 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.MolecularSequence$MolecularSequenceReferenceSeqComponent 
+146122 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Immunization$ImmunizationEducationComponent 
+146122 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Encounter$EncounterHospitalizationComponent 
+146122 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Encounter$EncounterLocationComponent 
+146122 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.DocumentReference$DocumentReferenceRelatesToComponent 
+146122 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.MolecularSequence$MolecularSequenceRepositoryComponent 
+146122 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.MedicationAdministration$MedicationAdministrationPerformerComponent 
+146122 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Encounter$ClassHistoryComponent 
+146122 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Encounter$DiagnosisComponent 
+146122 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Procedure$ProcedureFocalDeviceComponent 
+146122 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.MedicationAdministration$MedicationAdministrationDosageComponent 
+146122 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.Appointment 
+146122 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.DeviceRequest$DeviceRequestParameterComponent 
+146122 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.MedicationDispense$MedicationDispensePerformerComponent 
+146122 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Specimen$SpecimenContainerComponent 
+146122 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.NutritionOrder$NutritionOrderSupplementComponent 
+146122 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Procedure$ProcedurePerformerComponent 
+146122 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.MolecularSequence$MolecularSequenceVariantComponent 
+146122 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.QuestionnaireResponse$QuestionnaireResponseItemComponent 
+146122 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.Coverage 
+146122 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.CarePlan$CarePlanActivityComponent 
+146122 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.MedicationRequest$MedicationRequestSubstitutionComponent 
+146122 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.AllergyIntolerance 
+146123 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.DocumentReference$DocumentReferenceContextComponent 
+146123 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.MedicationDispense$MedicationDispenseSubstitutionComponent 
+146123 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.DocumentReference$DocumentReferenceContentComponent 
+146123 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.MolecularSequence$MolecularSequenceStructureVariantComponent 
+146123 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Specimen$SpecimenProcessingComponent 
+146123 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.Task 
+146123 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.Condition 
+146123 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.NutritionOrder$NutritionOrderOralDietComponent 
+146123 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Immunization$ImmunizationProtocolAppliedComponent 
+146123 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.Provenance 
+146123 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.ImmunizationRecommendation$ImmunizationRecommendationRecommendationComponent 
+146123 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.Goal 
+146123 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Encounter$StatusHistoryComponent 
+146123 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.NutritionOrder$NutritionOrderEnteralFormulaComponent 
+146123 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Specimen$SpecimenCollectionComponent 
+146123 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.MolecularSequence$MolecularSequenceQualityComponent 
+146123 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.Composition 
+146124 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.DetectedIssue 
+146124 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.AppointmentResponse 
+146124 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.DeviceMetric$DeviceMetricCalibrationComponent 
+146124 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Encounter$EncounterParticipantComponent 
+146124 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.CareTeam$CareTeamParticipantComponent 
+146124 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.DiagnosticReport 
+146124 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.MedicationRequest$MedicationRequestDispenseRequestComponent 
+146124 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.ImagingStudy$ImagingStudySeriesComponent 
+146124 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Immunization$ImmunizationPerformerComponent 
+146124 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Immunization$ImmunizationReactionComponent 
+146124 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.ClaimResponse 
+146124 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.Account 
+146124 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.EpisodeOfCare 
+146125 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.QuestionnaireResponse$QuestionnaireResponseItemAnswerComponent 
+146125 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.MolecularSequence$MolecularSequenceStructureVariantOuterComponent 
+146125 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.ClaimResponse$ErrorComponent 
+146125 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.ClaimResponse$AddedItemComponent 
+146125 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Task$TaskRestrictionComponent 
+146125 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.ClaimResponse$NoteComponent 
+146125 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Provenance$ProvenanceEntityComponent 
+146125 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Condition$ConditionStageComponent 
+146125 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Task$TaskOutputComponent 
+146125 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Composition$SectionComponent 
+146125 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.RiskAssessment 
+146125 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Provenance$ProvenanceAgentComponent 
+146125 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.NutritionOrder$NutritionOrderOralDietTextureComponent 
+146125 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.Claim 
+146125 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.VisionPrescription 
+146125 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.RequestGroup 
+146125 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.NutritionOrder$NutritionOrderEnteralFormulaAdministrationComponent 
+146125 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.DiagnosticReport$DiagnosticReportMediaComponent 
+146125 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.ClaimResponse$TotalComponent 
+146125 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Goal$GoalTargetComponent 
+146125 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Composition$CompositionRelatesToComponent 
+146126 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Account$CoverageComponent 
+146126 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.AllergyIntolerance$AllergyIntoleranceReactionComponent 
+146126 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Account$GuarantorComponent 
+146126 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.Contract 
+146126 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.ImagingStudy$ImagingStudySeriesInstanceComponent 
+146126 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.ClaimResponse$PaymentComponent 
+146126 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Composition$CompositionAttesterComponent 
+146126 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.EpisodeOfCare$EpisodeOfCareStatusHistoryComponent 
+146126 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.CarePlan$CarePlanActivityDetailComponent 
+146126 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.MolecularSequence$MolecularSequenceStructureVariantInnerComponent 
+146126 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Coverage$ClassComponent 
+146126 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.ImagingStudy$ImagingStudySeriesPerformerComponent 
+146126 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Task$ParameterComponent 
+146126 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.ClaimResponse$ItemComponent 
+146126 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.DetectedIssue$DetectedIssueEvidenceComponent 
+146126 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Condition$ConditionEvidenceComponent 
+146126 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.NutritionOrder$NutritionOrderOralDietNutrientComponent 
+146126 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.MolecularSequence$MolecularSequenceQualityRocComponent 
+146126 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.DetectedIssue$DetectedIssueMitigationComponent 
+146126 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.MedicationRequest$MedicationRequestDispenseRequestInitialFillComponent 
+146126 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.ClaimResponse$AdjudicationComponent 
+146126 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.CommunicationRequest 
+146126 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Appointment$AppointmentParticipantComponent 
+146126 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.ClaimResponse$InsuranceComponent 
+146126 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Coverage$CostToBeneficiaryComponent 
+146126 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.EpisodeOfCare$DiagnosisComponent 
+146126 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.ImmunizationEvaluation 
+146127 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.Slot 
+146127 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Composition$CompositionEventComponent 
+146127 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.ImmunizationRecommendation$ImmunizationRecommendationRecommendationDateCriterionComponent 
+146127 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Contract$SignatoryComponent 
+146127 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.ClaimResponse$ItemDetailComponent 
+146127 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Claim$ItemComponent 
+146127 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Contract$LegalLanguageComponent 
+146127 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.CommunicationRequest$CommunicationRequestPayloadComponent 
+146127 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Contract$ContentDefinitionComponent 
+146127 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Coverage$ExemptionComponent 
+146127 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Claim$CareTeamComponent 
+146127 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Contract$ComputableLanguageComponent 
+146127 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Claim$AccidentComponent 
+146127 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Claim$PayeeComponent 
+146127 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.ClaimResponse$AddedItemDetailComponent 
+146127 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Claim$DiagnosisComponent 
+146127 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.RequestGroup$RequestGroupActionComponent 
+146127 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Claim$InsuranceComponent 
+146127 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Claim$ProcedureComponent 
+146127 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Contract$FriendlyLanguageComponent 
+146127 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Claim$RelatedClaimComponent 
+146127 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Contract$TermComponent 
+146127 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.VisionPrescription$VisionPrescriptionLensSpecificationComponent 
+146127 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Claim$SupportingInformationComponent 
+146127 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.ClinicalImpression 
+146127 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.RiskAssessment$RiskAssessmentPredictionComponent 
+146127 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.RequestGroup$RequestGroupActionConditionComponent 
+146127 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Contract$ContractAssetComponent 
+146128 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Contract$ContractOfferComponent 
+146128 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.ClinicalImpression$ClinicalImpressionFindingComponent 
+146128 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.ClaimResponse$AddedItemSubDetailComponent 
+146128 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Claim$DetailComponent 
+146128 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.RequestGroup$RequestGroupActionRelatedActionComponent 
+146128 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.VisionPrescription$PrismComponent 
+146128 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Contract$SecurityLabelComponent 
+146128 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.ClinicalImpression$ClinicalImpressionInvestigationComponent 
+146128 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.ClaimResponse$SubDetailComponent 
+146128 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Contract$ActionComponent 
+146128 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Contract$AssetContextComponent 
+146128 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Contract$AnswerComponent 
+146128 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Claim$SubDetailComponent 
+146128 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.Questionnaire 
+146129 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Contract$ActionSubjectComponent 
+146129 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Contract$ContractPartyComponent 
+146129 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Contract$ValuedItemComponent 
+146129 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource class: org.hl7.fhir.r4.model.FamilyMemberHistory 
+146129 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.FamilyMemberHistory$FamilyMemberHistoryConditionComponent 
+146129 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Questionnaire$QuestionnaireItemComponent 
+146129 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Questionnaire$QuestionnaireItemInitialComponent 
+146129 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Questionnaire$QuestionnaireItemEnableWhenComponent 
+146129 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Scanning resource block class: org.hl7.fhir.r4.model.Questionnaire$QuestionnaireItemAnswerOptionComponent 
+146184 [pool-2-thread-1] DEBUG ca.uhn.fhir.context.ModelScanner Done scanning FHIR library, found 175 model entries in 69ms 
+146186 [pool-2-thread-1] DEBUG o.o.c.f.c.e.r.BaseRetrieveProvider No profile-specific template id specified. Returning unfiltered resources. 
+146248 [pool-2-thread-1] DEBUG o.o.c.f.c.e.r.BaseRetrieveProvider No profile-specific template id specified. Returning unfiltered resources. 
+146254 [pool-2-thread-1] DEBUG o.o.c.f.c.e.r.BaseRetrieveProvider No profile-specific template id specified. Returning unfiltered resources. 
+146279 [pool-2-thread-1] DEBUG o.o.c.f.c.e.r.BaseRetrieveProvider No profile-specific template id specified. Returning unfiltered resources. 
+146312 [pool-2-thread-1] INFO  o.o.c.f.u.r.ig.IgConventions Auto-detected repository configuration: IGConventions [typeLayout=DIRECTORY_PER_TYPE, categoryLayout=FLAT compartmentLayout=FLAT, filenameMode=ID_ONLY] 
+146332 [pool-2-thread-1] INFO  o.o.c.f.u.r.ig.IgConventions Auto-detected repository configuration: IGConventions [typeLayout=FLAT, categoryLayout=FLAT compartmentLayout=FLAT, filenameMode=ID_ONLY] 
+146334 [pool-2-thread-1] DEBUG o.o.c.f.c.e.r.BaseRetrieveProvider No profile-specific template id specified. Returning unfiltered resources. 
+146362 [pool-2-thread-1] DEBUG o.o.c.f.c.e.r.BaseRetrieveProvider No profile-specific template id specified. Returning unfiltered resources. 
+146364 [pool-2-thread-1] DEBUG o.o.c.f.c.e.r.BaseRetrieveProvider No profile-specific template id specified. Returning unfiltered resources. 
+146364 [pool-2-thread-1] DEBUG o.o.c.f.c.e.r.BaseRetrieveProvider No profile-specific template id specified. Returning unfiltered resources. 
+
+elapsed: 2.216 seconds
